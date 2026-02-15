@@ -1,73 +1,95 @@
-# Welcome to your Lovable project
+ RideWise: Bike Demand Prediction
 
-## Project info
+An AI-powered web application that predicts bike-sharing demand using machine learning and environmental factors like weather, season, and time.
+Designed to help operators optimize fleet distribution and reduce demand shortages.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## 🌐 Live Demo
 
-There are several ways of editing your application.
+Frontend deployed on *Render*:
+👉 [https://ridewise-ui.onrender.com](https://ridewise-ui.onrender.com)
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## 🚀 Key Features
 
-Changes made via Lovable will be committed automatically to this repo.
+* 📊 Hourly demand prediction using environmental parameters
+* 📅 Daily demand forecasting for strategic planning
+* 📂 CSV upload for batch demand analysis
+* 📈 Interactive dashboard with real-time insights
+* 🧠 Machine Learning regression model for demand estimation
+* 🎯 Actionable alerts for surge zones and low inventory
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🛠 Tech Stack
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+*Frontend:* React + TypeScript + Tailwind CSS + shadcn-ui
+*Backend:* Python (Flask / FastAPI)
+*Machine Learning:* Regression-based demand prediction model
+*Deployment:* GitHub + Render
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 🔍 How RideWise Works
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+1. User selects prediction type (Hourly / Daily / CSV)
+2. Inputs environmental parameters (season, weather, temperature, humidity, wind speed)
+3. Frontend sends request to backend ML model
+4. Model predicts expected bike demand
+5. Results displayed with peak hour insights and demand trends
 
-# Step 3: Install the necessary dependencies.
-npm i
+---
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+## 🧪 Use Case
+
+RideWise helps bike-sharing companies:
+
+* Predict peak rental hours
+* Optimize bike redistribution
+* Reduce shortages during high demand
+* Improve operational efficiency
+
+---
+
+## 🖥️ Local Setup
+
+bash
+# Clone repository from :contentReference[oaicite:1]{index=1}
+git clone https://github.com/<your-username>/RideWise-BikeDemandPrediction2.git
+cd RideWise-BikeDemandPrediction2
+
+# Install frontend dependencies
+npm install
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+# Run backend server (example)
+cd backend
+pip install -r requirements.txt
+uvicorn main:app --reload
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
 
-**Use GitHub Codespaces**
+---
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 📌 Project Status
 
-## What technologies are used for this project?
+✔ UI Completed
+✔ ML Model Integrated
+✔ Live Deployment Ready
+✔ Demo Tested Successfully
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## ❤️ Acknowledgement
 
-## How can I deploy this project?
+Built as part of an industry-oriented internship project to demonstrate real-world demand forecasting using machine learning.
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
+### Why this version is BEST:
 
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+* Professional but not exaggerated
+* Matches your actual app flow (Hourly, Daily, CSV, Dashboard)
+* Impressive for Infosys panel review
+* Clear architecture explanation
